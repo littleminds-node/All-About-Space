@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Explorer 🚀</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #080B24;
+            color: white;
+            text-align: center;
+        }
+
+        header {
+            padding: 65px 20px;
+            background: linear-gradient(135deg, #171443, #40236D);
+        }
+
+        header h1 {
+            font-size: 45px;
+            color: #C8B6FF;
+        }
+
+        header p {
+            font-size: 18px;
+        }
+
+        nav {
+            background: #201B50;
+            padding: 18px;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #AFA5FF;
+        }
+
+        section {
+            padding: 45px 20px;
+        }
+
+        h2 {
+            color: #C8B6FF;
+            font-size: 30px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background: #201D4D;
+            padding: 25px;
+            border-radius: 18px;
+            width: 220px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            background: #30276D;
+        }
+
+        .emoji {
+            font-size: 50px;
+        }
+
+        button {
+            background: #9275F5;
+            color: white;
+            border: none;
+            padding: 13px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 10px;
+        }
+
+        button:hover {
+            background: #7052D8;
+        }
+
+        #spaceFact {
+            font-size: 18px;
+            color: #AEEBFF;
+            margin: 20px;
+        }
+
+        footer {
+            background: #171443;
+            padding: 25px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header id="home">
+        <h1>🚀 SPACE EXPLORER</h1>
+        <p>Discover the wonders of our amazing universe!</p>
+        <p>🌎 Explore • Learn • Discover 🌌</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#planets">Planets</a>
+        <a href="#galaxies">Galaxies</a>
+        <a href="#astronauts">Astronauts</a>
+        <a href="#facts">Fun Facts</a>
+    </nav>
+
+    <section>
+        <h2>🌌 Welcome to Space!</h2>
+        <p>
+            Space is a huge and mysterious place filled with
+            stars, planets, galaxies and many amazing things.
+            Are you ready to explore?
+        </p>
+    </section>
+
+    <section id="planets">
+        <h2>🪐 The Eight Planets</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="emoji">☄️</div>
+                <h3>Mercury</h3>
+                <p>The smallest planet and closest to the Sun.</p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🟡</div>
+                <h3>Venus</h3>
+                <p>The hottest planet in our solar system.</p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🌍</div>
+                <h3>Earth</h3>
+                <p>Our beautiful home planet.</p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🔴</div>
+                <h3>Mars</h3>
+                <p>Known as the Red Planet.</p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🟠</div>
+                <h3>Jupiter</h3>
+                <p>The largest planet in our solar system.</p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🪐</div>
+                <h3>Saturn</h3>
+                <p>Famous for its beautiful rings.</p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🔵</div>
+                <h3>Uranus</h3>
+                <p>A planet that rotates on its side.</p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🌊</div>
+                <h3>Neptune</h3>
+                <p>A distant, deep-blue planet.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="galaxies">
+        <h2>✨ Galaxies</h2>
+        <div class="card" style="margin:auto;">
+            <div class="emoji">🌌</div>
+            <h3>The Milky Way</h3>
+            <p>
+                The Milky Way is the galaxy where our solar
+                system is located. It contains billions of stars!
+            </p>
+        </div>
+    </section>
+
+    <section id="astronauts">
+        <h2>👨‍🚀 Astronauts</h2>
+        <p>
+            Astronauts are people trained to travel and work
+            in space. They explore space and carry out
+            important scientific experiments.
+        </p>
+        <div class="emoji">🚀 👨‍🚀 🌎</div>
+    </section>
+
+    <section id="facts">
+        <h2>🎲 Random Space Facts</h2>
+        <p id="spaceFact">Click the button to discover a space fact!</p>
+
+        <button onclick="showFact()">Discover a Fact ✨</button>
+    </section>
+
+    <footer>
+        <h3>🚀 SPACE EXPLORER</h3>
+        <p>Keep looking up and keep exploring!</p>
+        <p>Made by a Space Lover 🌌</p>
+    </footer>
+
+    <script>
+        const facts = [
+            "The Sun is actually a star!",
+            "Jupiter is the biggest planet.",
+            "Mars is known as the Red Planet.",
+            "The Moon is Earth's natural satellite.",
+            "Saturn has a beautiful ring system.",
+            "There are eight planets in our solar system.",
+            "Neptune is the farthest planet from the Sun."
+        ];
+
+        function showFact() {
+            let randomNumber = Math.floor(Math.random() * facts.length);
+
+            document.getElementById("spaceFact").innerHTML =
+                facts[randomNumber];
+        }
+    </script>
+
+</body>
+</html>
